@@ -1,0 +1,7 @@
+streamlit
+requests
+pandas
+seaborn
+matplotlib
+fastapi
+uvicorn
